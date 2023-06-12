@@ -1,0 +1,7 @@
+{
+  "name": "speedtest-benchmark-2023",
+  "tech": "benchmark",
+  "year": 2023,
+  "commitDate": "12-06-2023-18-48-22",
+  "description": "Тесты производительности CPU, IO и памяти на чистом Rust"
+}
